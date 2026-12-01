@@ -81,7 +81,7 @@ storyBlocks: &storyBlocks
 backend:
   name: github
   repo: ethancanne/gias-hope-2
-  automatic_deployments: false
+  skip_ci: true
 media_folder: public
 public_folder: /
 collections:
@@ -256,7 +256,11 @@ collections:
                   label: 'Name',
                   name: 'name',
                   widget: 'string',
-                  pattern: '^[a-z0-9]+(?:-[a-z0-9]+)*$',
+                  pattern:
+                    [
+                      '^[a-z0-9]+(?:-[a-z0-9]+)*$',
+                      'Must be lowercase alphanumeric with hyphens (e.g., field-name)',
+                    ],
                 }
               - {
                   label: 'Type',
