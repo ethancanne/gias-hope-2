@@ -3,16 +3,19 @@ pageInformation:
   title: Our Impact
   link: /our-impact
   description: See the lives transformed and communities uplifted through the work of Gia's Hope.
+  headerImage: ''
   desktopPageImage: /pexels-shaani-sewwandi-2937148.jpg
   mobilePageImage: /pexels-shaani-sewwandi-2937148.jpg
   isHidden: false
   hasButton: false
+  buttonType: ''
+  isUnderConstruction: false
   order: 1
 featuredData:
   - text: Adoption Grants Awarded
     number: 42
   - text: Families Freed from Modern-day Slavery
-    number: 4
+    number: 5
   - text: Families Served at Gia's Hope Farm Friends
     number: 65
   - text: International Missionaries Supported
@@ -43,4 +46,3 @@ detailsData:
     image: /ting-ministries2.webp
     link: ''
 ---
-
